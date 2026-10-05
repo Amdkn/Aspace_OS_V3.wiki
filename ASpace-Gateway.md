@@ -1,4 +1,4 @@
-﻿# A'Space Gateway
+# A'Space Gateway
 
 Mission: [#542](https://github.com/Amdkn/Aspace_OS_V3/issues/542)
 

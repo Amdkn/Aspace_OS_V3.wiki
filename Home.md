@@ -1,4 +1,4 @@
-﻿# A'Space V4 Wiki
+# A'Space V4 Wiki
 
 This directory is the version-controlled source for the GitHub Wiki mirror.
 

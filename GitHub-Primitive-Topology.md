@@ -1,4 +1,4 @@
-﻿# GitHub Primitive Topology
+# GitHub Primitive Topology
 
 Canonical source in-repo: [GITHUB_PRIMITIVE_TOPOLOGY_V4.md](https://github.com/Amdkn/Aspace_OS_V3/blob/main/docs/governance/GITHUB_PRIMITIVE_TOPOLOGY_V4.md)
 
